@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
-import { FiArrowUpRight, FiMenu, FiX, FiPhone, FiMail, FiLock } from "react-icons/fi";
+import { FiArrowUpRight, FiMenu, FiX, FiPhone, FiMail, FiLock, FiMapPin } from "react-icons/fi";
 import { BrandLogo } from "./brand-logo";
 import { navigation, BRIGHTHR_LOGIN_URL } from "./site-navigation";
 
@@ -170,6 +170,10 @@ export function MobileSidebar() {
                           <FiMail size={13} className="shrink-0" />
                           <span>Info@falcoonzpay.co.uk</span>
                         </a>
+                        <div className="inline-flex items-start gap-2 text-slate-400 pt-1 leading-relaxed">
+                          <FiMapPin size={13} className="mt-0.5 shrink-0 text-cyan-400" />
+                          <span>FALCOONZ LTD (No. 17238383) · Unit 1b King Edward Street, King Edward Court, Nottingham, England, NG1 1EW</span>
+                        </div>
                       </div>
                     </div>
                   </div>

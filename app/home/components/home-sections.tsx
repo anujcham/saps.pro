@@ -4,6 +4,7 @@ import {
   FiShield,
   FiPhone,
   FiMail,
+  FiMapPin,
 } from "react-icons/fi";
 import { HomeReveal } from "./home-reveal";
 import { HeroCyberCanvas } from "./hero-cyber-canvas";
@@ -568,6 +569,16 @@ export function HomeSections() {
                       </div>
                       Info@falcoonzpay.co.uk
                     </a>
+
+                    <div className="flex items-start gap-4 text-sm text-slate-300 pt-1">
+                      <div className="flex size-11 shrink-0 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-400">
+                        <FiMapPin size={18} />
+                      </div>
+                      <div className="leading-relaxed">
+                        <p className="font-semibold text-white">FALCOONZ LTD <span className="font-mono text-xs text-cyan-400">(Company No. 17238383)</span></p>
+                        <p className="text-xs sm:text-sm text-slate-400">Unit 1b King Edward Street, King Edward Court, Nottingham, England, NG1 1EW</p>
+                      </div>
+                    </div>
                   </div>
 
                   <div className="mt-8 grid grid-cols-2 gap-4 border-t border-cyan-500/15 pt-6 font-mono text-xs text-slate-400">

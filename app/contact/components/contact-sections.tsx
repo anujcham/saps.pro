@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { FiPhone, FiMail, FiCheck, FiShield, FiClock, FiSend, FiArrowRight, FiCheckCircle } from "react-icons/fi";
+import { FiPhone, FiMail, FiCheck, FiShield, FiClock, FiSend, FiArrowRight, FiMapPin } from "react-icons/fi";
 
 export function ContactSections() {
   const [submitted, setSubmitted] = useState(false);
@@ -130,6 +130,15 @@ export function ContactSections() {
                     </div>
                     <span>Info@falcoonzpay.co.uk</span>
                   </a>
+                  <div className="flex items-start gap-3 text-sm text-slate-300 pt-1">
+                    <div className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-cyan-500/10 border border-cyan-400/30 text-cyan-400">
+                      <FiMapPin size={16} />
+                    </div>
+                    <div className="leading-relaxed">
+                      <p className="font-semibold text-white">FALCOONZ LTD <span className="font-mono text-xs text-cyan-400">(No. 17238383)</span></p>
+                      <p className="text-xs text-slate-400">Unit 1b King Edward Street, King Edward Court, Nottingham, England, NG1 1EW</p>
+                    </div>
+                  </div>
                 </div>
               </div>
 

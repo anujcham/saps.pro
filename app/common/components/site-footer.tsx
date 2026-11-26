@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FiMail, FiPhone, FiShield, FiClock, FiCheckCircle } from "react-icons/fi";
+import { FiMail, FiPhone, FiShield, FiClock, FiCheckCircle, FiMapPin } from "react-icons/fi";
 import { BrandLogo } from "./brand-logo";
 
 const footerServices = [
@@ -73,6 +73,12 @@ export function SiteFooter() {
                 >
                   <FiMail size={13} /> Info@falcoonzpay.co.uk
                 </a>
+                <div className="mt-3 flex items-start gap-2 text-xs text-slate-400 leading-relaxed">
+                  <FiMapPin size={13} className="mt-0.5 shrink-0 text-cyan-400" />
+                  <span>
+                    Unit 1b King Edward Street, King Edward Court, Nottingham, England, NG1 1EW
+                  </span>
+                </div>
               </div>
             </div>
           </div>
@@ -105,16 +111,23 @@ export function SiteFooter() {
           </div>
         </div>
 
-        {/* Regulatory timeline note */}
-        <div className="rounded-xl border border-cyan-500/15 bg-slate-900/50 px-4 py-3 text-xs text-slate-400">
-          <span className="font-semibold text-cyan-300">Statutory Timelines:</span> Companies House: 9 months from year end · HMRC Corporation Tax: 12 months from year end · VAT: Quarterly digital submissions.
+        {/* Statutory Company Disclosures (UK Companies Act 2006) */}
+        <div className="rounded-xl border border-cyan-500/15 bg-slate-900/50 px-4 py-3 text-xs text-slate-400 space-y-1.5">
+          <p>
+            <span className="font-semibold text-cyan-300">Statutory Disclosures:</span>{" "}
+            <span className="text-slate-200 font-medium">FALCOONZ LTD</span> (trading as Falcoonz PAY) · Private Limited Company registered in England &amp; Wales · Company No.{" "}
+            <span className="text-slate-200 font-mono font-semibold">17238383</span> · Registered Office: Unit 1b King Edward Street, King Edward Court, Nottingham, England, NG1 1EW.
+          </p>
+          <p>
+            <span className="font-semibold text-cyan-300">Statutory Timelines:</span> Companies House: 9 months from year end · HMRC Corporation Tax: 12 months from year end · VAT: Quarterly digital submissions.
+          </p>
         </div>
 
         {/* Bottom bar */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-cyan-500/15 pt-6 text-xs text-slate-500 sm:flex-row">
-          <p>© 2026 Falcoonz PAY (www.falcoonzpay.com). Next-Gen Fintech &amp; Payroll Infrastructure · United Kingdom.</p>
+          <p>© 2026 FALCOONZ LTD trading as Falcoonz PAY (www.falcoonzpay.co.uk). Next-Gen Fintech &amp; Payroll Infrastructure · United Kingdom.</p>
           <div className="flex items-center gap-6">
-            <span className="text-cyan-400/80 font-mono">10 to 150+ Enterprise Scale</span>
+            <span className="text-cyan-400/80 font-mono">Company No. 17238383</span>
           </div>
         </div>
       </div>
