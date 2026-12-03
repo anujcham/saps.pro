@@ -68,10 +68,10 @@ export function SiteFooter() {
                   <FiPhone size={13} className="text-cyan-400" /> +44 7739 569783
                 </a>
                 <a
-                  href="mailto:Info@falcoonzpay.co.uk"
+                  href="mailto:Payroll@falcoonzpay.co.uk"
                   className="mt-1 flex items-center gap-2 text-xs text-cyan-400/90 hover:underline"
                 >
-                  <FiMail size={13} /> Info@falcoonzpay.co.uk
+                  <FiMail size={13} /> Payroll@falcoonzpay.co.uk
                 </a>
                 <div className="mt-3 flex items-start gap-2 text-xs text-slate-400 leading-relaxed">
                   <FiMapPin size={13} className="mt-0.5 shrink-0 text-cyan-400" />

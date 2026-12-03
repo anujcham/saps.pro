@@ -122,13 +122,13 @@ export function ContactSections() {
                     <span>+44 7739 569783</span>
                   </a>
                   <a
-                    href="mailto:Info@falcoonzpay.co.uk"
+                    href="mailto:Payroll@falcoonzpay.co.uk"
                     className="flex items-center gap-3 text-sm font-semibold text-cyan-400 transition-colors hover:underline hover:text-cyan-300"
                   >
                     <div className="flex size-10 items-center justify-center rounded-xl bg-cyan-500/10 border border-cyan-400/30 text-cyan-400">
                       <FiMail size={16} />
                     </div>
-                    <span>Info@falcoonzpay.co.uk</span>
+                    <span>Payroll@falcoonzpay.co.uk</span>
                   </a>
                   <div className="flex items-start gap-3 text-sm text-slate-300 pt-1">
                     <div className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-cyan-500/10 border border-cyan-400/30 text-cyan-400">

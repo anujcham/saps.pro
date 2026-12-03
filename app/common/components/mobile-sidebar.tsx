@@ -164,11 +164,11 @@ export function MobileSidebar() {
                           <span>+44 7739 569783</span>
                         </a>
                         <a
-                          href="mailto:Info@falcoonzpay.co.uk"
+                          href="mailto:Payroll@falcoonzpay.co.uk"
                           className="inline-flex items-center gap-2 text-cyan-400/90 hover:underline active:text-cyan-300"
                         >
                           <FiMail size={13} className="shrink-0" />
-                          <span>Info@falcoonzpay.co.uk</span>
+                          <span>Payroll@falcoonzpay.co.uk</span>
                         </a>
                         <div className="inline-flex items-start gap-2 text-slate-400 pt-1 leading-relaxed">
                           <FiMapPin size={13} className="mt-0.5 shrink-0 text-cyan-400" />

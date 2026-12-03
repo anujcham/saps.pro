@@ -561,13 +561,13 @@ export function HomeSections() {
                     </a>
 
                     <a
-                      href="mailto:Info@falcoonzpay.co.uk"
+                      href="mailto:Payroll@falcoonzpay.co.uk"
                       className="flex items-center gap-4 text-base sm:text-lg font-semibold text-cyan-400 transition-colors hover:underline sm:text-lg"
                     >
                       <div className="flex size-11 shrink-0 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-400">
                         <FiMail size={18} />
                       </div>
-                      Info@falcoonzpay.co.uk
+                      Payroll@falcoonzpay.co.uk
                     </a>
 
                     <div className="flex items-start gap-4 text-sm text-slate-300 pt-1">
