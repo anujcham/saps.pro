@@ -13,6 +13,7 @@ const footerNavigation = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
+  { label: "Workers", href: "/workers" },
   { label: "Contact & Consultation", href: "/contact" },
 ];
 
