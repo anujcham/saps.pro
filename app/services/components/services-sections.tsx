@@ -219,9 +219,7 @@ export function ServicesSections() {
               </div>
             </div>
 
-            <p className="mt-8 max-w-3xl text-base sm:text-lg text-slate-300 leading-relaxed">
-              We mathematically optimize payroll structures to minimize unnecessary National Insurance and corporate tax drag while staying 100% compliant with UK statutory regulations. Your staff receive payslips immediately with zero errors.
-            </p>
+            
 
             {/* 3 Pillar Cards */}
             <div className="mt-12 grid gap-6 md:grid-cols-3">

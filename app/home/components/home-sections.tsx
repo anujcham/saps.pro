@@ -24,13 +24,13 @@ const realityPoints = [
 
 const approachPillars = [
   {
-    title: "Intelligent Payroll",
+    title: "Intelligent Recruitment",
     subtitle: "Hybrid Tax Efficiency",
     description:
-      "Dynamically model salary, dividends, and benefits to optimize tax deductibility and eliminate excess employer NI legally.",
+      "Dynamically model salary, dividends, and benefits to optimize tax deductibility.",
   },
   {
-    title: "Instant Disbursals",
+    title: "Instant Payroll and Disbursals",
     subtitle: "Faster Payments Rails",
     description:
       "Direct integration with UK Faster Payments infrastructure. Batch disburse multi-staff wages in seconds 24/7/365.",
@@ -80,7 +80,7 @@ export function HomeSections() {
               {/* Service Pills */}
               <div className="mt-5 flex flex-wrap items-center gap-2 font-mono text-[11px] font-semibold text-cyan-300">
                 <span className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 backdrop-blur-sm shadow-[0_0_10px_rgba(0,240,255,0.15)]">
-                  Smart Hybrid Payroll
+                  Real Time Recruitment
                 </span>
                 <span className="text-slate-600">•</span>
                 <span className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 backdrop-blur-sm shadow-[0_0_10px_rgba(0,240,255,0.15)]">
@@ -331,7 +331,7 @@ export function HomeSections() {
                 <div className="rounded-xl border border-cyan-500/20 bg-slate-900/50 p-6 backdrop-blur-sm">
                   <h4 className="text-lg font-bold text-cyan-400">Reduced Liabilities</h4>
                   <p className="mt-2 text-sm leading-relaxed text-slate-300">
-                    Precision salary-dividend modeling that legally reduces employer NI contributions and enhances workforce net take-home.
+                    Precision salary-dividend modeling that legally reduces recruitment expenses and enhances workforce net take-home.
                   </p>
                 </div>
 
@@ -507,7 +507,7 @@ export function HomeSections() {
                     id="contact-title"
                     className="mt-4 text-4xl font-extrabold leading-tight tracking-[-0.035em] text-white sm:text-5xl lg:text-6xl"
                   >
-                    Let&apos;s Accelerate Your Payroll.
+                    Let&apos;s Accelerate Your Recruitment.
                   </h2>
                   <div className="mt-4 h-1 w-16 rounded-full bg-gradient-to-r from-cyan-400 to-emerald-400" />
                   <p className="mt-6 text-base leading-relaxed text-slate-300 sm:text-lg">
